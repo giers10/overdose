@@ -34,7 +34,7 @@
 
   <?php
   $dir ="pics";
-  $images = glob("$dir/*");
+  $images = glob("$dir/*.{jpg,png,bmp}", GLOB_BRACE); //strato version doesnt check for imagetype!!!
 
   $js_images = json_encode($images);
 
