@@ -21,7 +21,7 @@ $initial_speed = isset($_GET['s'])? $_GET['s'] : 200; //in Milliseconds (less = 
 
 //Show playbutton and speedslider and allow mouse controls?
 
-$allowInterface = isset($_GET['i']) ? $_GET['i'] == 1 ? true:false : true;
+$allowInterface = isset($_GET['noui']) ? false : true;
 
 //User interface options
 $min_speed = isset($_GET['smin']) ? $_GET['smin'] : 2000;
