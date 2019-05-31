@@ -7,7 +7,7 @@
 *
 **/
 
-//127.0.0.1/Master/Alles/overdose/index.php?t=Beautiful Brutalism&d=brutalismus&s=200&smax=40&smin=2000&i=1
+//127.0.0.1/Master/Alles/overdose/index.php?t=Beautiful Brutalism&d=brutalismus&s=200&smax=40&smin=2000&i=1 ..test
 
 if(isset($_GET['d'])){
   $dir = $_GET['d'];
