@@ -9,6 +9,7 @@ t = Title in head and visible on loading screen. If none is set, shows "Overdose
 s = Initial speed in milliseconds  
 smax = max speed, the lower the faster  
 smin = min speed, the lower the faster - has to be bigger (!) than smax because less milliseconds = more speed!
+i = Interactivity: if set to 0, GUI is hidden, mouse controls are turned of and the speed is fixed to s
 
 Examples:    
 
